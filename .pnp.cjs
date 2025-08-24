@@ -494,6 +494,7 @@ const RAW_RUNTIME_STATE =
           ["@types/node", "npm:20.19.11"],\
           ["@types/react", "npm:19.1.11"],\
           ["@types/react-dom", "virtual:2509f25549fb3398fb7e95f4acc454dfce2b867ae1391f90906ada47b1b86c4d4fa6c5624b14d801aea5b3436f9cda67b5f0565bca86c3570fd453a97cc37a48#npm:19.1.7"],\
+          ["cjs-package", "workspace:packages/cjs-package"],\
           ["my-app", "workspace:packages/my-app"],\
           ["next", "virtual:2509f25549fb3398fb7e95f4acc454dfce2b867ae1391f90906ada47b1b86c4d4fa6c5624b14d801aea5b3436f9cda67b5f0565bca86c3570fd453a97cc37a48#npm:15.5.0"],\
           ["react", "npm:19.1.0"],\
