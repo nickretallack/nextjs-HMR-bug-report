@@ -1,0 +1,7 @@
+{
+  "name": "cjs-package",
+  "type": "commonjs",
+  "exports": {
+    ".": "./index.js"
+  }
+}
